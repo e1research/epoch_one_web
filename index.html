@@ -9,7 +9,7 @@
   <!-- ======================================================== -->
   <title>Epoch One BracU | Student-Led AI Collective & Research at BRAC University</title>
   <meta name="description" content="Epoch One is a student-led Artificial Intelligence collective at BRAC University. Founded by Kazi Sakib Hasan, Epoch One aims to develop standard ML systems, original applied AI research, and quality datasets." />
-  <meta name="keywords" content="Epoch One, Epoch One BracU, BRAC University AI, Kazi Sakib Hasan, AI Bangladesh, Machine Learning BRACU, Epoch One Social, AI Collective" />
+  <meta name="keywords" content="Epoch One, Epoch One BracU, BRAC University AI, Kazi Sakib Hasan, AI Bangladesh, Machine Learning BRACU, AI Collective" />
   <meta name="author" content="Epoch One" />
   <meta name="robots" content="index, follow" />
 
@@ -17,7 +17,6 @@
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Epoch One BracU — Student-Led AI Collective" />
   <meta property="og:description" content="Building the strongest undergraduate Machine Learning & Data Science ecosystem at BRAC University." />
-  <meta property="og:url" content="https://epochone.social/" />
 
   <!-- Twitter Meta -->
   <meta name="twitter:card" content="summary_large_image" />
@@ -31,7 +30,6 @@
     "@type": "EducationalOrganization",
     "name": "Epoch One",
     "alternateName": "Epoch One BracU",
-    "url": "https://epochone.social/",
     "parentOrganization": {
       "@type": "CollegeOrUniversity",
       "name": "BRAC University"
@@ -44,7 +42,6 @@
     },
     "description": "Student-led AI collective dedicated to advancing Artificial Intelligence and Data Science at BRAC University.",
     "sameAs": [
-      "https://epochone.social/",
       "https://kazisakibhasan.github.io/"
     ]
   }
@@ -566,7 +563,7 @@
     <!-- Header -->
     <header>
       <div class="header-content">
-        <a href="https://epochone.social/" class="brand" target="_blank">
+        <a href="./index.html" class="brand">
           <div class="brand-logo">E1</div>
           <div>
             <div class="brand-title">Epoch One</div>
@@ -574,8 +571,8 @@
           </div>
         </a>
 
-        <a href="https://epochone.social/" target="_blank" class="official-link-btn">
-          Visit epochone.social <span>&rarr;</span>
+        <a href="#tab-publications" class="official-link-btn" onclick="switchTab('publications'); return false;">
+          Publications <span>&rarr;</span>
         </a>
       </div>
     </header>
@@ -583,6 +580,7 @@
     <!-- Navigation Tabs -->
     <nav class="tab-bar" aria-label="Page Tabs">
       <button class="tab-btn active" onclick="switchTab('about')">About Epoch One</button>
+      <button class="tab-btn" onclick="switchTab('publications')">Publications</button>
       <button class="tab-btn" onclick="switchTab('news')">News & Announcements</button>
     </nav>
 
@@ -619,8 +617,8 @@
         </div>
       </section>
 
-      <!-- Founder Spotlight -->
-      <h2 class="section-title">Founder</h2>
+      <!-- Founder Profiles -->
+      <h2 class="section-title">Founders</h2>
       <div class="founder-card">
         <div class="founder-header">
           <div>
@@ -628,38 +626,57 @@
             <p class="founder-subtitle">Published Researcher • Undergraduate @ BRAC University</p>
           </div>
           <div class="founder-links">
-            <a href="https://kazisakibhasan.github.io/" target="_blank" class="founder-btn">
-              Website ↗
-            </a>
-            <a href="https://epochone.social/members" target="_blank" class="founder-btn">
-              All Epoch One Members ↗
-            </a>
+            <a href="https://kazisakibhasan.github.io/" target="_blank" rel="noopener noreferrer" class="founder-btn">Website ↗</a>
           </div>
         </div>
-
         <p class="founder-body">
-          Kazi Sakib Hasan is an ML researcher specializing in data science, trustworthy ML, and efficient AI systems. He gained experience in industry AI R&D through Japan’s government-funded program in collaboration with Chowa Giken Corporation, contributing to real-world solutions involving 3D point cloud regression—achieving significant improvements in accuracy and training efficiency, resulting in a technology currently being considered for patent filing.
-          <br><br>
-          He continued his work with Chowa Giken Corporation as an ML Research Engineer Intern, supporting applied AI research and evaluation for industry initiatives. He is the lead researcher of peer-reviewed publications, including a <em>Scientific Reports</em> (Nature Portfolio) paper on responsible AI, and IEEE conference papers on interpretable and efficient machine learning. He appears to be the first undergraduate in Bangladesh to publish in Scientific Reports without any formal supervision. Additionally, he served as a peer reviewer for Q1/Q2 journals and as an instructor for the Asia-Pacific Olympiad in AI (APOAI) 2026. He is currently pursuing his undergraduate studies at BRAC University.
+          Machine Learning (ML) researcher specializing in data science, trustworthy ML, and efficient AI systems. Experienced in industry AI R&amp;D through Japan’s government-funded program in collaboration with Chowa Giken Corporation. Contributed to the development of a technology based on 3-dimensional data, which has since been filed for patent protection with the Japan Patent Office (JPO). Continued collaboration with Chowa Giken Corporation as an ML Research Engineer Intern, supporting applied AI research, experimentation, and evaluation for industry projects. Lead researcher of peer-reviewed publications in biomedical ML, including papers in <em>PLOS ONE</em> and <em>Scientific Reports</em>. Served as a peer reviewer for multiple Q1/Q2 journals and as an instructor for the Asia-Pacific Olympiad in AI (APOAI) 2026.
         </p>
-
         <div class="credentials-pills">
-          <span class="pill">Q1 Journal Author</span>
-          <span class="pill">IEEE Conferences</span>
-          <span class="pill">Chowa Giken Corp (Japan)</span>
-          <span class="pill">APOAI 2026 Instructor</span>
-          <span class="pill">Q1/Q2 Reviewer</span>
+          <span class="pill">Q1 Journal Lead Researcher</span>
+          <span class="pill">Patent-pending Inventor</span>
+          <span class="pill">ML R&amp;D Japan</span>
         </div>
       </div>
 
-      <!-- Outbound Link Banner -->
+      <div class="founder-card">
+        <div class="founder-header">
+          <div>
+            <h3 class="founder-name">Irfan Sadi Dhrubo</h3>
+            <p class="founder-subtitle">Software/AI Engineer • Undergraduate @ BRAC University</p>
+          </div>
+        </div>
+        <p class="founder-body">
+          A Software Engineer and AI Developer at Carparkly, an Australia-based startup, with two years of professional experience in software development and AI-driven solutions. Experienced in developing iOS applications, with a portfolio of published apps on the Apple App Store.
+        </p>
+        <div class="credentials-pills">
+          <span class="pill">Software Engineer</span>
+          <span class="pill">Australia-based Startup</span>
+        </div>
+      </div>
+
+      <div class="founder-card">
+        <div class="founder-header">
+          <div>
+            <h3 class="founder-name">Most. Afia Anjum Borsha</h3>
+            <p class="founder-subtitle">Published Researcher • Graduate @ BRAC University</p>
+          </div>
+        </div>
+        <p class="founder-body">
+          A graduate of BRAC University and a published researcher in <em>IEEE Access</em>, with research contributions in developing a low-latency guardrail for LLM prompt safety. She is also an alumna of the Harvard Aspire Leaders Program (ALP ’25), reflecting her commitment to academic excellence, research, and leadership development.
+        </p>
+        <div class="credentials-pills">
+          <span class="pill">Q1 Journal Author</span>
+        </div>
+      </div>
+
       <div class="cta-banner">
         <div>
-          <h4>Explore Our Projects & Full Ecosystem</h4>
-          <p>Read about current initiatives.</p>
+          <h4>Explore Our Research</h4>
+          <p>Browse journal articles, conference papers, and preprints.</p>
         </div>
-        <a href="https://epochone.social/" target="_blank" class="official-link-btn">
-          Go to Epoch One Official Site &rarr;
+        <a href="#tab-publications" onclick="switchTab('publications'); return false;" class="official-link-btn">
+          View Publications &rarr;
         </a>
       </div>
     </div>
@@ -675,6 +692,47 @@
     <!--                 START OF NEWS AND ANNOUNCEMENTS TAB                   -->
     <!--                                                                        -->
     <!-- ====================================================================== -->
+
+    <section id="tab-publications" class="tab-pane" aria-labelledby="publications-heading">
+      <section class="hero">
+        <span class="hero-badge">Research & Scholarship</span>
+        <h1 id="publications-heading">Publications</h1>
+        <p>Journal articles, conference papers, and preprints by Epoch One researchers.</p>
+      </section>
+
+      <div class="news-grid">
+        <article class="news-card"><div class="card-body">
+          <div class="card-meta"><span class="badge badge-news">Journal</span><time class="card-date">2026</time></div>
+          <h3 class="card-title">Advancing cardiovascular disease diagnosis with an interpretable and responsible AI framework</h3>
+          <p class="card-excerpt">Kazi Sakib Hasan and Irfan Sadi Dhrubo. <em>Scientific Reports</em>, 16, 15452.</p>
+          <a href="https://www.nature.com/articles/s41598-026-35451-3" target="_blank" rel="noopener noreferrer" class="card-link">Read article &rarr;</a>
+        </div></article>
+        <article class="news-card"><div class="card-body">
+          <div class="card-meta"><span class="badge badge-news">Journal</span><time class="card-date">2026</time></div>
+          <h3 class="card-title">Gradient boosting models for gallstone disease classification: A comparative study using demographic and clinical data</h3>
+          <p class="card-excerpt">Kazi Sakib Hasan and Sumaiya Hossain Puspita. <em>PLOS ONE</em>, 21(10), e0361572.</p>
+          <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0361572" target="_blank" rel="noopener noreferrer" class="card-link">Read article &rarr;</a>
+        </div></article>
+        <article class="news-card"><div class="card-body">
+          <div class="card-meta"><span class="badge badge-announcement">Conference</span><time class="card-date">2026</time></div>
+          <h3 class="card-title">Distinguishing Mainshocks from Foreshocks Using Spatiotemporal Labeling and Interpretable Ensemble Learning</h3>
+          <p class="card-excerpt">Kazi Sakib Hasan, Most. Afia Anjum Borsha, Faiyaz Bin Zaman, Azra Humayra Alam Prova, and Mahir Hasan Chowdhury. DOI: <a href="https://doi.org/10.1109/QPAIN69676.2026.11546104" target="_blank" rel="noopener noreferrer">10.1109/QPAIN69676.2026.11546104</a>.</p>
+          <a href="https://ieeexplore.ieee.org/abstract/document/11546104/" target="_blank" rel="noopener noreferrer" class="card-link">View on IEEE Xplore &rarr;</a>
+        </div></article>
+        <article class="news-card"><div class="card-body">
+          <div class="card-meta"><span class="badge badge-announcement">Conference</span><time class="card-date">2026</time></div>
+          <h3 class="card-title">BE-KNN: An Efficient Extension of k-Nearest Neighbors via Stable and Deterministic Ensemble Learning</h3>
+          <p class="card-excerpt">Kazi Sakib Hasan and Mohammed Montasir Abdullah. DOI: <a href="https://doi.org/10.1109/QPAIN69676.2026.11546650" target="_blank" rel="noopener noreferrer">10.1109/QPAIN69676.2026.11546650</a>.</p>
+          <a href="https://ieeexplore.ieee.org/document/11546650/" target="_blank" rel="noopener noreferrer" class="card-link">View on IEEE Xplore &rarr;</a>
+        </div></article>
+        <article class="news-card"><div class="card-body">
+          <div class="card-meta"><span class="badge badge-news">Preprint</span><time class="card-date">2026</time></div>
+          <h3 class="card-title">Tabular Foundation AI Models in Healthcare: A WHO-Inspired Benchmark for Responsible AI and Trustworthiness</h3>
+          <p class="card-excerpt">Kazi Sakib Hasan, Most. Afia Anjum Borsha, Raiseen Jahan Ritu, and Lotifur Shabbir. medRxiv preprint.</p>
+          <a href="https://www.medrxiv.org/content/10.64898/2026.11.23.26368797v1" target="_blank" rel="noopener noreferrer" class="card-link">View preprint &rarr;</a>
+        </div></article>
+      </div>
+    </section>
 
     <div id="tab-news" class="tab-pane">
       <section class="hero">
@@ -748,9 +806,7 @@ This publication exemplifies Epoch One’s core purpose: empowering BRAC Univers
             <p class="card-excerpt">
               Due to management issues, the E1 project is being temporarily shut down for an unspecified duration. Membership requests are no longer accepted. Thank you for staying with us, and we hope to return very soon.
             </p>
-            <a href="https://epochone.social/announcements" target="_blank" class="card-link">
-              Website &rarr;
-            </a>
+            <span class="card-link" aria-label="Announcement">Announcement</span>
           </div>
         </article>
 
@@ -795,7 +851,7 @@ This publication exemplifies Epoch One’s core purpose: empowering BRAC Univers
         &copy; Epoch One — Student-Led AI Collective at BRAC University.
       </p>
       <p style="margin-top: 6px;">
-        Official Website: <a href="https://epochone.social/" target="_blank">epochone.social</a> • 
+        Publications and updates • 
         Founder: <a href="https://kazisakibhasan.github.io/" target="_blank">Kazi Sakib Hasan</a>
       </p>
     </footer>
@@ -809,13 +865,10 @@ This publication exemplifies Epoch One’s core purpose: empowering BRAC Univers
       document.querySelectorAll('.tab-pane').forEach(pane => pane.classList.remove('active'));
 
       // Activate selected tab & content
-      if (tabName === 'about') {
-        document.querySelectorAll('.tab-btn')[0].classList.add('active');
-        document.getElementById('tab-about').classList.add('active');
-      } else if (tabName === 'news') {
-        document.querySelectorAll('.tab-btn')[1].classList.add('active');
-        document.getElementById('tab-news').classList.add('active');
-      }
+      const tabIndex = { about: 0, publications: 1, news: 2 }[tabName];
+      if (tabIndex === undefined) return;
+      document.querySelectorAll('.tab-btn')[tabIndex].classList.add('active');
+      document.getElementById(`tab-${tabName}`).classList.add('active');
     }
   </script>
 </body>
